@@ -1,0 +1,73 @@
+<ion-content [fullscreen]="true">
+  <div class="cep-form">
+    <ion-input
+      [(ngModel)]="cep"
+      (ionChange)="onCepChange($event)"
+      label="Cep:"
+      label-placement="floating"
+      fill="solid"
+      placeholder="Digite o CEP para Consulta"
+      inputmode="numeric"
+      maxlength="9"
+      pattern="[0-9-]*"
+    ></ion-input>
+
+    <ion-button
+      expand="block"
+      (click)="buscarCep()"
+      [disabled]="loading || cepDigits.length !== 8"
+    >
+      <ion-spinner *ngIf="loading" name="lines-small"></ion-spinner>
+      <span *ngIf="!loading">Buscar</span>
+    </ion-button>
+
+    <ion-text color="danger" *ngIf="error" class="error">{{ error }}</ion-text>
+
+    <ion-card *ngIf="address">
+      <ion-card-header>
+        <ion-card-title>Resultado</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list>
+          <ion-item>
+            <ion-label><strong>Logradouro:</strong></ion-label>
+            <div>{{address.logradouro}}</div>
+          </ion-item>
+          <ion-item>
+            <ion-label><strong>Bairro:</strong></ion-label>
+            <div>{{address.bairro}}</div>
+          </ion-item>
+          <ion-item>
+            <ion-label><strong>Cidade:</strong></ion-label>
+            <div>{{address.localidade}}</div>
+          </ion-item>
+          <ion-item>
+            <ion-label><strong>Estado:</strong></ion-label>
+            <div>{{address.uf}}</div>
+          </ion-item>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>
+<ion-footer slot="bottom">
+  <div id="tabs">
+    <ion-tab-bar color="light">
+      <ion-tab-button routerLink="/home" tab="1">
+        <ion-icon name="home-sharp"></ion-icon>
+        <ion-label>Home</ion-label>
+      </ion-tab-button>
+
+      <ion-tab-button routerLink="/api" tab="2" hidden>
+        <ion-icon name="person-sharp"></ion-icon>
+        <ion-label>API</ion-label>
+      </ion-tab-button>
+
+      <ion-tab-button routerLink="/about" tab="3">
+        <ion-icon name="extension-puzzle-sharp"></ion-icon>
+        <ion-label>Perfil</ion-label>
+        <ion-badge color="danger"></ion-badge>
+      </ion-tab-button>
+    </ion-tab-bar>
+  </div>
+</ion-footer>

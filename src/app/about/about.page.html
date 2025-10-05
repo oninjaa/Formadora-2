@@ -1,0 +1,69 @@
+<ion-content [fullscreen]="true">
+  <div id="contentperfil">
+    <ion-avatar id="perfil">
+      <img alt="imgperfil" src="assets/perfil.jpeg" />
+    </ion-avatar>
+  </div>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Informações</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-list>
+        <ion-item>
+          <ion-icon aria-hidden="true" name="person" slot="start"></ion-icon>
+          <ion-label>
+            <ion-text>Nome:</ion-text><br /><span>
+              Lucas Leonardo Bragança da Silva</span
+            >
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-icon
+            aria-hidden="true"
+            name="book-sharp"
+            slot="start"
+          ></ion-icon>
+          <ion-label>
+            <ion-text>Código de Turma:</ion-text>
+            <br />
+            <span> 2025-2-PAS23103-CG-ADS0301N </span>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-icon aria-hidden="true" name="location" slot="start"></ion-icon>
+          <ion-label>
+            <ion-text>Unidade:</ion-text><span> Campo Grande</span>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-icon aria-hidden="true" name="time" slot="start"></ion-icon>
+          <ion-label>
+            <ion-text>Horário:</ion-text><span> Noite</span>
+          </ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
+<ion-footer>
+  <div id="tabs">
+    <ion-tab-bar color="light">
+      <ion-tab-button routerLink="/home" tab="1">
+        <ion-icon name="home-sharp"></ion-icon>
+        <ion-label>Home</ion-label>
+      </ion-tab-button>
+
+      <ion-tab-button routerLink="/api" tab="2">
+        <ion-icon name="person-sharp"></ion-icon>
+        <ion-label>API</ion-label>
+      </ion-tab-button>
+
+      <ion-tab-button routerLink="/about" tab="3">
+        <ion-icon name="extension-puzzle-sharp"></ion-icon>
+        <ion-label>Perfil</ion-label>
+        <ion-badge color="danger"></ion-badge>
+      </ion-tab-button>
+    </ion-tab-bar>
+  </div>
+</ion-footer>

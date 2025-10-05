@@ -1,0 +1,53 @@
+<ion-content [fullscreen]="true">
+  <div id="logoUni">
+    <img id="logoUnisuam" alt="Logo Unisuam" src="assets/unisuam-seeklogo.png" />
+  </div>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Formadora II</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <ion-label
+        >Essa é uma aplicação desenvolvida com o objetivo de facilitar a
+        consulta de endereços a partir do Código de Endereçamento Postal (CEP).
+        Através de uma interface simples e intuitiva, o usuário pode inserir um
+        CEP e obter rapidamente informações como logradouro, bairro, cidade e
+        estado. foi desenvolvido utilizando tecnologias modernas de
+        desenvolvimento mobile e integra uma API pública de CEP para realizar
+        consultas em tempo real. Este projeto tem como finalidade colocar em
+        prática os conhecimentos adquiridos ao longo do curso, abordando
+        conceitos de consumo de APIs.
+      </ion-label>
+      <br /><br />
+      <span>
+        <h2>
+          <strong>
+            Navegue até a aba "API" para começar a usar a aplicação.
+          </strong>
+        </h2>
+      </span>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
+<ion-footer slot="bottom">
+  <div id="tabs">
+    <ion-tab-bar color="light">
+      <ion-tab-button routerLink="/home" tab="1" hidden>
+        <ion-icon name="home-sharp"></ion-icon>
+        <ion-label>Home</ion-label>
+      </ion-tab-button>
+
+      <ion-tab-button routerLink="/api" tab="2">
+        <ion-icon name="person-sharp"></ion-icon>
+        <ion-label>API</ion-label>
+        <ion-badge color="danger"></ion-badge>
+      </ion-tab-button>
+
+      <ion-tab-button routerLink="/about" tab="3" hidden>
+        <ion-icon name="extension-puzzle-sharp"></ion-icon>
+        <ion-label>Perfil</ion-label>
+      </ion-tab-button>
+    </ion-tab-bar>
+  </div>
+</ion-footer>
